@@ -15,6 +15,7 @@
 ### **สรุปงานที่ทำใน Sprint (Summary of Tasks Completed)**  
 
 1. **การพัฒนา CI/CD Pipeline**  
+   - **ต้น กรีนฟิลด์ เพอร์โพส และเอ๋ย :**
    - **หน้าที่**  
      - ออกแบบ และพัฒนา CI/CD Pipeline โดยใช้ GitHub Actions  
      - ตั้งค่า CI Pipeline เพื่อทำการ Build และ Push ขึ้น Docker Hub จากนั้น Pull ลงมา Test Application โดยอัตโนมัติ  
