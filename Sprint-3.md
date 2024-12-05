@@ -39,11 +39,10 @@
 
 ### **การวิเคราะห์ปัญหา และการแก้ไข (Problem Analysis and Solutions)**  
 
-1. **ปัญหา:** Deployment ล้มเหลวเนื่องจาก AWS EC2 Instance ไม่มีสิทธิ์เข้าถึง Docker Hub Registry  
-   - **สาเหตุ:** Credentials สำหรับ Docker Hub ไม่ถูกตั้งค่าใน GitHub Secrets  
-   - **การแก้ไข:**  
-     - เพิ่ม Docker Hub Credentials ใน GitHub Secrets  
-     - อัปเดต Workflow ให้ใช้ Secrets สำหรับการ Login เข้า Docker Hub  
+1. **ปัญหา:** ปัญหาเรื่อง integrate cd ของ frontend กับ backend   
+   - **สาเหตุ:** ไม่สามารถเปลี่ยน ip server เป็นของเครื่อง ec2 ได้  
+   - **การแก้ไข:** เพิ่มโค้ดใน user-data ให้มันไปแก้ไขค่าใน .env แล้ว build ขึ้นมาใหม่
+
 2. **ปัญหา:** EC2 Instance ปิดตัวเองอัตโนมัติ (Shutdown) และไม่สามารถเปิดได้
    - **สาเหตุ:** ปัญหาด้านเครือข่าย – ระบบขาดการเชื่อมต่อกับเซิร์ฟเวอร์ AWS ทำให้ Instance ปิดตัวลง
    - **การแก้ไข:** รีสตาร์ทและตรวจสอบใหม่
