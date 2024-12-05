@@ -16,14 +16,14 @@
 
 1. **การพัฒนา CI/CD Pipeline**  
    - **หน้าที่**  
-     - ออกแบบและพัฒนา CI/CD Pipeline โดยใช้ GitHub Actions  
-     - ตั้งค่า CI Pipeline เพื่อทำการ Build และ Test Application โดยอัตโนมัติ  
+     - ออกแบบ และพัฒนา CI/CD Pipeline โดยใช้ GitHub Actions  
+     - ตั้งค่า CI Pipeline เพื่อทำการ Build และ Push ขึ้น Docker Hub จากนั้น Pull ลงมา Test Application โดยอัตโนมัติ  
      - ตั้งค่า CD Pipeline เพื่อนำ Docker Image ไป Deploy บน AWS EC2  
      - เพิ่ม Environment Variables และ GitHub Secrets เพื่อความปลอดภัยในการทำงาน  
-     - สร้าง Bash Script สำหรับขั้นตอนการ Deploy อัตโนมัติ  
+     - สร้าง Bash Script สำหรับขั้นตอนการ Deploy โดยอัตโนมัติ  
      - ทดสอบความเสถียรของ CI/CD Pipeline  
-     - วิเคราะห์และแก้ไขปัญหาในกระบวนการ Build และ Deployment  
-     - ตั้งค่า Docker เพื่อสร้างและจัดเก็บ Docker Image บน Docker Hub  
+     - วิเคราะห์ และแก้ไขปัญหาในกระบวนการ Build และ Deployment  
+     - ตั้งค่า Docker เพื่อสร้าง และจัดเก็บ Docker Image บน Docker Hub  
 
 2. **README Documentation**  
    - **ต้น กรีนฟิลด์ และเพอร์โพส :**  
